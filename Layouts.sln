@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Layouts.StackLayout", "Layouts.StackLayout\Layouts.StackLayout.csproj", "{FDE19A38-F9BE-48F6-A46F-9805071E4EC9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Layouts.Grid", "Layouts.Grid\Layouts.Grid.csproj", "{1FD97C83-4FC0-4972-A9CA-47DFC0CB8BC0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FDE19A38-F9BE-48F6-A46F-9805071E4EC9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDE19A38-F9BE-48F6-A46F-9805071E4EC9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDE19A38-F9BE-48F6-A46F-9805071E4EC9}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{FDE19A38-F9BE-48F6-A46F-9805071E4EC9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDE19A38-F9BE-48F6-A46F-9805071E4EC9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FDE19A38-F9BE-48F6-A46F-9805071E4EC9}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{1FD97C83-4FC0-4972-A9CA-47DFC0CB8BC0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1FD97C83-4FC0-4972-A9CA-47DFC0CB8BC0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1FD97C83-4FC0-4972-A9CA-47DFC0CB8BC0}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{1FD97C83-4FC0-4972-A9CA-47DFC0CB8BC0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1FD97C83-4FC0-4972-A9CA-47DFC0CB8BC0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1FD97C83-4FC0-4972-A9CA-47DFC0CB8BC0}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F7A61EB9-5A03-4504-A78A-BFE8A236835D}
+	EndGlobalSection
+EndGlobal

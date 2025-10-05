@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Layouts.StackLayout.MainPage"
+             BackgroundColor="Red">
+
+    <StackLayout
+        Orientation="Vertical"
+        Spacing="8"
+        BackgroundColor="Beige"
+        Margin="8,16"
+        Padding="8">
+
+        <Button Text="Uno"/>
+        <Button Text="Dos"/>
+        <Label Text=".NET MAUI"
+               BackgroundColor="Chocolate"/>
+        <Button Text="Tres"/>
+        <Button Text="Cuatro"/>
+        <Button Text="Cinco"/>
+        <Button Text="Seis"/>
+    </StackLayout>
+    
+</ContentPage>
